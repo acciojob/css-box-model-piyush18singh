@@ -1,9 +1,27 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
 
-/* Your CSS Code here. */
-.box {
-            width: 300px;                  /* width */
-            background-color: lightblue;   /* background color */
-            border: 15px solid blue;       /* border */
-            padding: 50px;                 /* padding */
-            margin: 20px;                  /* margin */
-        }
+#box-model {
+    /* Dimensions */
+    width: 300px;
+
+    /* Colors */
+    background-color: lightblue;
+    border: 15px solid blue;
+
+    /* Spacing */
+    padding: 50px;
+    margin: 20px;
+
+    /* Optional Typography to match image */
+    font-family: Arial, sans-serif;
+    text-align: left;
+    line-height: 1.4;
+    color: #333;
+}
